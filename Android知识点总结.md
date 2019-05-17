@@ -1,1 +1,1 @@
-Welcome to the wanAndroid wiki!
+收集Android方方面面的知识，平时项目遇到的bug，等各种信息
